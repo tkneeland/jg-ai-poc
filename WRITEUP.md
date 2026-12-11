@@ -19,7 +19,7 @@ Dispatch Desk reads the shared service inbox and runs the coordinator's four ste
 3. **Client reply.** The client gets the estimate. If it's over the cap, the email says so and asks for approval of the difference, **but the job is never held up**. The tech goes out anyway.
 4. **Forward to Tony.** Tony gets one structured dispatch email per job: location, problem, urgency, estimate vs cap, and the on-site contact.
 
-Tony assigns each job to a technician from his **Dispatch** board, which shows every tech's phone number. When the job is done, the **technician app** won't let the tech close it without before and after photos and a note. The board flags any completed job that has **No photos**, and any invoice still unpaid after 30 days.
+Tony assigns each job to a technician from his **Dispatch** board, which shows every tech's phone number. When the job is done, the **technician app** won't let the tech close it without before and after photos and a note. The only way to close a job without photos is a deliberate office override: it asks for confirmation first, and the board then flags the job **No photos**, and any invoice still unpaid after 30 days.
 
 On top of that, **the board** shows every open job by stage. Across the top, a **Needs a human** bar counts only what someone should act on (going quiet, over cap and unapproved, missing info, open emergencies, jobs closed without photos, invoices not paid after 30 days), and clicking a count highlights those jobs. It flags any job with no activity for 5 days ("Quiet 6d · no client reply to the $3,950 estimate"), and Claude drafts the follow-up in one click. Nothing goes quiet without someone seeing it.
 
