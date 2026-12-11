@@ -104,6 +104,7 @@ No email account handy? Use **Simulate client email** and pick a template; it ru
 **5. Tony assigns a tech.** Switch the profile to **Tony**.
 - **Inbox**: one clean dispatch email with location, problem, urgency, estimate vs cap and the on-site contact.
 - **Dispatch**: his board, with **New from the desk**, **Out with a tech** and **Completed**. Every job shows the tech's name and phone number. On **Wawa #212**, click **Assign tech** and pick **Luis Ortega** (each tech shows their area and how many jobs they have open). The card moves to **Out with a tech** and the job appears on Luis's phone.
+- Say it plainly: The Dispatch board is an optional idea, there if Tony wants it. If he'd rather keep working the way he does now, nothing changes for him: the dispatch email still lands in his inbox.
 
 **6. A contracted job skips Marcy.** **Simulate client email → Wawa · ice machine flush → Send.** It's a contracted service at $500, within the $1,500 cap, so it goes straight to client confirmation and Tony with no estimate step.
 

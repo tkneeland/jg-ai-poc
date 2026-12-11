@@ -9,7 +9,7 @@
 - **Tony**: the client's dispatcher. Assigns techs, approves parts, gets texted by techs. NOT a mishearing of "Tommy" (only the opening "Hey, Tony" is).
 - **Marcy**: billing, 25 years. Hand-writes invoices in QuickBooks, tracks billing holds in Excel, chases AR every morning.
 - **Coordinators**: own each job; manually enter requests into "Field Desk" (work-order system) and reply to clients via Outlook or client portals.
-- Agreed POC scope: automate the coordinator's four activities (intake, quoting, client response, forwarding to Tony). Leave Tony's work with techs untouched.
+- Agreed POC scope: automate the coordinator's four activities (intake, quoting, client response, forwarding to Tony). Tony's work with techs stays as it is; the POC adds an optional Dispatch board he can use if he's interested.
 
 ## Agent skills
 
@@ -51,7 +51,7 @@ repository keeps its own base SHA, branch, verification result, and pull request
 
 - Ground every requirement in what was agreed on the discovery call; do not invent client requirements.
 - Tony is the role-play client's dispatcher, not a mishearing of Tommy.
-- Out of scope: Tony's work with technicians.
+- Tony's existing way of working with technicians stays intact; the Dispatch board is an optional extra, never required.
 
 ## Atlas repository workflow
 

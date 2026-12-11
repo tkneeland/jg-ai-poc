@@ -8,7 +8,7 @@ The coordinators own every job from intake to close, and they spend their day in
 
 The cost is people. Coordinators leave because the work isn't worth $20 an hour to them, and you asked for the math: nine or ten coordinators at $20 an hour. You also said what you want to see: that I understood the problem and solved it, not that I wired up every system.
 
-We agreed the POC would automate the coordinator's four activities. Tony also gets a simple board to assign technicians, so a job can be followed all the way to the tech's phone.
+We agreed the POC would automate the coordinator's four activities. I also added a simple board where Tony can assign technicians, so a job can be followed all the way to the tech's phone. The Dispatch board is an optional idea, there if Tony wants it. If he'd rather keep working the way he does now, nothing changes for him: the dispatch email still lands in his inbox.
 
 ## What it does
 
