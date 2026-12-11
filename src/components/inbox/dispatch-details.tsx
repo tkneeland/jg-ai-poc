@@ -48,7 +48,7 @@ export function DispatchDetails({ wo, client }: { wo: WorkOrder; client?: Client
           </dd>
         </dl>
       </div>
-      <p className="text-xs text-muted-foreground">Tony assigns the technician in Samsara: out of scope for this POC.</p>
+      <p className="text-xs text-muted-foreground">Tony assigns a technician from his Dispatch board.</p>
     </section>
   );
 }
